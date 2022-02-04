@@ -1,0 +1,1 @@
+Details for checking geometry with the PyGeom package.
